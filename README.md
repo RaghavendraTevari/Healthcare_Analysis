@@ -1,6 +1,5 @@
 # Healthcare_Analysis
-Since you are likely using a modern SQL dialect (like PostgreSQL or MySQL), these `CREATE TABLE` statements include the correct data types and **Foreign Key** relationships. This ensures data integrity—you can’t have a bill for an admission that doesn't exist!
----
+--
 
 ## 🏥 Hospital System: Schema Setup
 
